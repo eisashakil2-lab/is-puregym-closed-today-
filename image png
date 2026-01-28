@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Is puregym closed</title>
+
+  <!-- Link preview -->
+  <meta property="og:title" content="Is puregym closed?" />
+  <meta property="og:description" content="Click to check" />
+  <meta property="og:image" content="PUT_IMAGE_URL_HERE" />
+  <meta property="og:type" content="website" />
+
+</head>
+<body style="margin:0;display:flex;justify-content:center;align-items:center;height:100vh;background:#111;">
+  <img src="PUT_IMAGE_URL_HERE" style="max-width:90%;max-height:90%;" />
+</body>
+</html>
+
